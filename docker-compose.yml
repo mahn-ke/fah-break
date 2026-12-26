@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/fah-break:latest@sha256:938bd0d1435e392a903183200e4a1807862b645805c3dd60e64e50bb707f0932
+    image: ghcr.io/mahn-ke/fah-break:latest@sha256:24a7a40e10505926d331c3f4d005de637d2cb076e060845c65383697bf1b7673
     restart: unless-stopped
     volumes:
       - ${NGINX_HOME}/logs:/mnt/nginx-logs
